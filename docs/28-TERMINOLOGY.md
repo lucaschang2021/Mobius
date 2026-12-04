@@ -16,4 +16,11 @@ Use these terms consistently across future documentation and implementation.
 - **Architecture Exception** — explicit approved deviation from the current contract.
 - **Exact-SHA Authorization** — merge authority bound to the exact reviewed repository state.
 
-Avoid using **multi-agent orchestrator**, **Codex thread manager**, or **autonomous software factory** as the primary product definition.
+- **Harness Capsule** — compact projection of provider-specific, sourced quota/availability observations.
+- **Agent Group Chat** — scoped bidirectional native-session communication and human intervention surface.
+- **Project Progress** — acceptance-weighted projection of a versioned project scope.
+- **Adaptive Reasoning Scheduler** — capability-aware, budget-bounded next-turn effort policy.
+- **Shared Memory** — scoped, provenance-linked shared project context owned by Knowledge.
+- **Capability Declaration** — supported runtime actions, semantics and limitations, not inferred equivalence.
+
+Use lightweight cross-harness collaboration as the user-facing product description and engineering-change governance as its core. Avoid **multi-agent orchestrator**, **Codex thread manager**, or **autonomous software factory** as the sole product definition.

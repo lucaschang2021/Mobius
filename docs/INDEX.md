@@ -16,6 +16,7 @@ Read in this order:
 8. [`27-IMPLEMENTATION-PRIORITIES.md`](27-IMPLEMENTATION-PRIORITIES.md) — implementation order after the architecture reset.
 9. [`28-TERMINOLOGY.md`](28-TERMINOLOGY.md) — canonical terms.
 10. [`29-MOBIUS-SELF-GOVERNANCE.md`](29-MOBIUS-SELF-GOVERNANCE.md) — normative engineering rules for this repository.
+11. [`30-LIGHTWEIGHT-COLLABORATION-DESIGN.md`](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) — product experience, capsule, group chat, progress, shared memory and adaptive reasoning target contracts.
 
 The machine-readable repository-level authority is [`../ARCHITECTURE.toml`](../ARCHITECTURE.toml).
 
@@ -47,6 +48,9 @@ Not yet implemented as complete product capabilities:
 - Codex/Claude Code/Astra/Hermes runtime adapters;
 - persistent Change/event store;
 - knowledge projection;
+- live quota/availability observations and capsule UI;
+- bidirectional cross-harness group chat, shared context and accepted project progress;
+- adaptive reasoning policy and optional Orca integration;
 - production security/hardening.
 
 Documentation describing those capabilities is target architecture unless it explicitly states otherwise.

@@ -2,7 +2,7 @@
 
 > **Status:** Canonical product architecture
 >
-> Möbius is an **Architecture & Development Governance Control Plane for AI engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
+> Möbius is a **lightweight cross-harness collaboration layer backed by an Architecture & Development Governance Control Plane for AI engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
 
 ## 1. Product thesis
 
@@ -12,7 +12,7 @@ Frontier coding agents can already write software. The emerging systems problem 
 
 Möbius answers that problem.
 
-It is **not primarily a multi-agent orchestrator**. Multi-agent execution is one pluggable execution strategy. The product core is governance over engineering change.
+The user-facing product is a lightweight companion: Harness Capsule, Project Progress and Agent Group Chat. Cross-harness collaboration is a first-class experience; multi-agent orchestration is a pluggable execution strategy, not a replacement for the governance core. The primary governed object remains Change. Adaptive reasoning and scoped shared context are background services. See the [lightweight collaboration design](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for proposed protocols and acceptance criteria. All new collaboration capabilities are targets, not shipped features.
 
 ```text
 Agents execute.
@@ -91,7 +91,7 @@ EngineeringRuntime
 └── FutureRuntime
 ```
 
-The runtime plane performs execution; it does not own architecture or merge authority.
+The runtime plane performs execution; it does not own architecture or merge authority. It exposes capability-declared session, message delivery, quota observation and supported reasoning-effort controls. Application services coordinate bounded collaboration across ports. An optional Orca execution backend may be evaluated; native adapters remain independent. Unknown or unsupported capabilities must remain explicit.
 
 ### 3.4 Evidence Plane
 
@@ -126,7 +126,7 @@ Owns Git mechanics and exact repository state:
 
 Retains architecture decisions, engineering lessons, failure patterns, runtime compatibility findings, project history, and human-readable projections such as Obsidian Markdown.
 
-Knowledge is not allowed to override machine-readable project state silently.
+Knowledge is not allowed to override machine-readable project state silently. Scoped, provenance-linked shared project context may be delivered to authorized native sessions without indiscriminately copying conversation history.
 
 ## 4. Architecture Contract
 
@@ -252,7 +252,7 @@ Potential derived artifacts:
 - architecture contract violations;
 - test isolation regressions.
 
-## 7. Multi-agent execution is subordinate to governance
+## 7. Cross-harness collaboration is a first-class experience, subordinate to governance
 
 Möbius can route a change to multiple engineering roles, but orchestration is not the moat.
 
@@ -272,7 +272,7 @@ Möbius can route a change to multiple engineering roles, but orchestration is n
         Codex        Claude Code       Astra
 ```
 
-A single-agent workflow and a multi-agent workflow are governed by the same Change contract.
+A single-agent workflow and a multi-agent workflow are governed by the same Change contract. The group chat is a projection and command surface: messages may propose actions but cannot authorize them. The capsule exposes provider-specific quota observations, never fabricated universal units. Project progress is derived from admitted scope and current acceptance evidence, not chat assertions. Adaptive effort is a bounded runtime policy, never a way to bypass a gate.
 
 ## 8. Controller and automation authority
 
@@ -342,45 +342,7 @@ Protect:
 
 ## 11. Implementation strategy
 
-Möbius remains architecture-first but implementation must proceed narrowly.
-
-### Phase A — Architecture Contract MVP
-
-- repository scanner;
-- contract schema;
-- module map;
-- import/dependency graph;
-- baseline architecture snapshot;
-- initial architecture gate report.
-
-### Phase B — Codex governed execution
-
-- persistent runtime discovery/read/dispatch/status;
-- bounded Change contract;
-- execution evidence;
-- plan gate;
-- post-change architecture diff.
-
-### Phase C — Repository governance
-
-- branch/worktree lifecycle;
-- PR integration;
-- CI evidence;
-- exact-SHA review binding;
-- merge authorization.
-
-### Phase D — Multi-runtime
-
-- Claude Code / Astra / Hermes adapters;
-- capability negotiation;
-- normalized runtime evidence.
-
-### Phase E — Knowledge and organization memory
-
-- ADR extraction;
-- architecture-debt history;
-- project lessons;
-- Obsidian-compatible projection.
+Keep the initial static gate as the foundation. Establish governed Codex execution and persistent evidence, then prove the small three-surface product with two native harnesses. Add rule-based adaptive reasoning at supported turn boundaries, and harden repository authority before automated merges. Additional runtimes, optional Orca integration and advanced knowledge projection follow evidence of utility. See [Roadmap](../ROADMAP.md) and [implementation priorities](27-IMPLEMENTATION-PRIORITIES.md) for milestone dependencies and exit criteria.
 
 ## 12. Permanent design rules
 
@@ -396,3 +358,7 @@ Möbius remains architecture-first but implementation must proceed narrowly.
 10. **Architecture contracts are versioned and reviewable.**
 11. **Architecture drift must be observable before it becomes architecture collapse.**
 12. **Möbius must govern its own repository with the same rules it offers to others.**
+
+13. **Lightweight by default.** Preserve native workflows; expose details progressively.
+14. **Honest projections.** Quota, progress and capability uncertainty must remain visible.
+15. **Adaptive execution is bounded.** Effort selection never grants new authority or unlimited spending.
