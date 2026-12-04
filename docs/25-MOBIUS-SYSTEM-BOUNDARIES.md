@@ -14,12 +14,15 @@ Möbius governs software-development change. It is deliberately not the universa
 - repository/worktree/PR governance;
 - coding-runtime adapters;
 - architecture-debt and ADR memory;
-- exact-state review and merge authorization workflows.
+- exact-state review and merge authorization workflows;
+- lightweight cross-harness session/message collaboration and shared project context;
+- provider-specific quota observation and evidence-backed project progress projections;
+- bounded development-time adaptive reasoning effort policy.
 
 ## 2. Möbius does not own
 
 - frontier-model intelligence;
-- generic production inference routing;
+- generic production inference routing (development-time effort control within admitted Changes is in scope);
 - organization-wide AI policy outside software development;
 - computational-capital allocation across arbitrary workloads;
 - cross-organization trust/transaction protocols;
@@ -80,7 +83,7 @@ They may not implicitly:
 
 Möbius should be described as:
 
-> **Architecture & Development Governance Control Plane for AI Engineering**
+> **Lightweight cross-harness collaboration, backed by an Architecture & Development Governance Control Plane for AI Engineering.**
 
 not as:
 
@@ -90,4 +93,4 @@ not as:
 - a generic model router;
 - a replacement for Git/CI/IDEs.
 
-Those may be components, integrations, or execution strategies, but they are not the product definition.
+Multi-agent communication and lightweight management are first-class user experiences, but a large orchestration platform is not the product definition. Orca may be evaluated as an optional execution backend; T3 Code is UX inspiration. Neither is a required dependency or an implemented integration. The three default surfaces and their technical boundaries are defined in [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md).

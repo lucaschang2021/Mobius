@@ -12,8 +12,9 @@ When documents or examples disagree, use this order:
 2. `docs/20-MOBIUS-MASTER-ARCHITECTURE-v1.md` — product architecture;
 3. `docs/21-MOBIUS-ARCHITECTURE-CONTRACT.md` — generic contract semantics;
 4. `docs/23-ARCHITECTURE-GATE-SPEC.md` — gate semantics;
-5. stage/implementation notes;
-6. historical `Codex Domination` documents.
+5. `docs/30-LIGHTWEIGHT-COLLABORATION-DESIGN.md` — product experience and collaboration target contracts subordinate to governance;
+6. stage/implementation notes;
+7. historical `Codex Domination` documents.
 
 Historical documents remain useful evidence but do not override the current canonical product or repository architecture.
 
@@ -122,7 +123,7 @@ The repository is still pre-alpha. The initial code baseline proves only a narro
 - isolated tests;
 - CI self-gate.
 
-It does **not** yet claim full Architecture Diff, Git/PR governance, multi-runtime orchestration, merge authorization, knowledge projection, or production readiness.
+It does **not** yet claim full Architecture Diff, Git/PR governance, multi-runtime orchestration, merge authorization, knowledge projection, live quota telemetry, cross-harness chat, evidence-backed progress UI, adaptive reasoning, or production readiness.
 
 ## 9. Definition of repository health
 

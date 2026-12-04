@@ -1,8 +1,8 @@
 # Möbius Implementation Priorities
 
-> Status: **Execution order after architecture reset**
+> Status: **Execution priorities for lightweight collaboration**
 
-The architecture reset does not authorize broad implementation. The first releases should prove the governance thesis with deterministic tooling before adding broad multi-runtime orchestration.
+Preserve the deterministic governance foundation while prioritizing a small usable collaboration experience. Read-only UI and fake adapter prototyping may overlap the foundation; do not claim live capability until proven. The [Roadmap](../ROADMAP.md) defines milestone exit evidence.
 
 ## P0 — Architecture Contract MVP
 
@@ -67,28 +67,27 @@ Change Contract
 
 The previous persistent-thread work remains useful here.
 
-## P3 — Repository governance
+## P3 — Lightweight collaboration
 
-Add worktrees, PRs, CI observation, exact-SHA authorization, and controlled merge mechanics.
+Persist scoped sessions/messages and Change events; prove two native harnesses with bounded bidirectional communication and visible delivery failure. Add the three compact UI components, honest quota observations, accepted progress projection and minimal scoped shared context. Codex first; choose the second harness by verified capability. Use fake ports before live integration.
 
-## P4 — Multi-runtime
+## P4 — Adaptive reasoning
 
-Only after P0–P3 are stable:
+Implement deterministic effort policy, capability negotiation, user override, budgets and safe turn-boundary adjustments. Run matched fixed/adaptive comparisons. Do not claim savings or cross-provider compute equivalence in advance.
 
-- Claude Code;
-- Astra;
-- Hermes;
-- future runtimes.
+## P5 — Repository governance
 
-## P5 — Knowledge projection
+Add worktrees, PRs, CI observation, exact-SHA authorization, and controlled merge mechanics. Establish required safety boundaries before dispatch/integration; do not enable automated merge until authority is implemented and verified.
 
-Add ADR/debt/history extraction and Obsidian projection after authoritative machine state is stable.
+## P6 — Ecosystem and knowledge
+
+Expand native runtimes and evaluate optional Orca backend; add ADR/debt/history extraction and Obsidian projection after authoritative state is stable.
 
 ## Explicit non-priority
 
 Do not prioritize early:
 
-- graphical dashboard;
+- heavyweight graphical dashboard (the three-component companion UI is in scope);
 - large autonomous swarm;
 - generic model router;
 - autonomous release authority;
@@ -96,4 +95,4 @@ Do not prioritize early:
 
 The first product proof is simple:
 
-> Möbius can detect and prevent architecture drift in real AI-engineered repositories while allowing agents to keep shipping changes quickly.
+> Möbius can make heterogeneous native agents collaborate in one small workspace, expose trustworthy resource/progress state, and detect architectural regressions without sacrificing explicit authority.
