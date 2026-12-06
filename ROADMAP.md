@@ -1,211 +1,37 @@
 # Möbius Roadmap
 
-Möbius is being developed as an **Architecture & Development Governance Control Plane for AI engineering**.
+> Pre-alpha. The narrow Python Architecture Gate exists; the lightweight collaboration product and integrations are planned. Milestones are evidence-gated, not promised release dates.
 
-The original Codex control bridge remains the first execution proof, but the roadmap is now organized around governed software change rather than persistent-thread control alone.
+**Product goal:** a small companion workspace with a Harness Capsule, evidence-backed Project Progress and cross-harness Agent Group Chat. Behind it: shared context, adaptive reasoning and rigorous engineering-change governance.
 
-## Phase A — Architecture Contract MVP
+| Milestone | Deliverables | Exit evidence |
+|---|---|---|
+| A — Contract foundation | Harden contract validation, resolve relative imports, module graph, baseline snapshots, stable findings, architecture diff, baseline-no-regression | Reproduce reference project findings and preservation rules without executing target code |
+| B — Governed execution | Persistent Change/event store, Codex native session adapter, Plan Gate, scope/permissions, validation manifests, progress projection | One end-to-end bounded Change; deterministic event replay and evidence-backed acceptance; no implicit merge |
+| C — Lightweight collaboration | Capability registry, durable message routing, second verified harness, scoped context, quota observations, three-component companion UI | Real cross-harness message/reply, restart/retry, user pause, unknown/stale quota, evidence progress; project isolation |
+| D — Adaptive reasoning | Rule-based effort policy, capability mapping, safe turn boundaries, budgets, audit, manual override | Supported effort change confirmed in runtime; fixed-vs-adaptive matched evaluation, quality/cost/latency report |
+| E — Repository authority | Worktree/PR/CI mechanics, exact reviewed-head authorization, invalidation, controlled merge, hardening | New SHA invalidates previous approval; unauthorized merge denied in controlled paths; CI failure handled |
+| F — Ecosystem & knowledge | Additional runtime adapters, optional Orca evaluation, ADR/debt history, Obsidian projection, API/MCP | Adapter conformance, scoped retrieval, real reference users and independent integrations |
 
-Goal: make architectural intent machine-readable and reviewable before adding broad runtime orchestration.
+A–B are prerequisites for honest progress and governed dispatch; C may prototype read-only UI and fake adapters alongside foundations. Repository/permission safety must precede any automated side-effecting integration that requires it; automated merge is not in the early collaboration MVP. D requires verified effort capabilities and reliable validation feedback; it can overlap E without enabling merge. No claim of universal cross-harness quota normalization.
 
-Required capabilities:
+## Current baseline
 
-- versioned Architecture Contract schema;
-- repository/module discovery;
-- import/dependency graph extraction;
-- module responsibility map;
-- explicit side-effect and mutable-state policy;
-- baseline architecture snapshot;
-- deterministic Architecture Gate report;
-- PASS / FIX / BLOCK result with reproducible evidence.
+- TOML Architecture Contract loading and validation; static Python AST scanner.
+- Deterministic forbidden-import-prefix, module-level mutable literal, direct top-level-call and file-length rules; structured report and thin CLI.
+- Layered ports/adapters, tests and CI configuration.
 
-Definition of done:
+Full architecture diff, graph resolution, live adapters, messaging, progress, UI, shared memory, adaptive reasoning and exact-SHA authorization are not yet complete.
 
-A real repository can declare architectural rules and Möbius can detect at least:
+## Reference acceptance
 
-- one forbidden dependency direction;
-- one import-time side effect or unmanaged global state pattern;
-- one complexity-growth warning;
-- one test-isolation regression or missing fake-provider boundary.
+FinTerminal: adapter/entrypoint coupling, plugin side effects, hidden global state and initialization coupling.
+FlowTracer: bootstrap, provider/fake boundaries, acquisition/intelligence growth.
+Gallop: deterministic domain engines, event-journal authority, orchestration boundaries.
+Paddock is a candidate real collaboration workflow, subject to user-approved scope, not a completed experiment.
 
-## Phase B — Codex Governed Execution
+## Non-goals
 
-Goal: preserve the original Codex-first control-loop work while placing it under a Change contract.
+No replacement IDE, comprehensive Jira-like dashboard, unlimited autonomous swarm, generic production inference router or automatic release authority. No mandatory migration to Orca or another vendor. No elaborate GUI before the core experience is demonstrable. Keep the existing governance core and machine authority independent of the UI.
 
-Required capabilities:
-
-- discover persistent Codex threads;
-- read structured context;
-- dispatch one bounded Change;
-- observe execution status;
-- bind task execution to a repository/branch/worktree;
-- snapshot the Architecture Contract before execution;
-- capture implementation evidence;
-- run a Plan Gate before dispatch.
-
-Definition of done:
-
-```text
-Controller
-  -> selects repository + Change objective
-  -> Möbius loads architecture contract
-  -> validates plan
-  -> targets CodexRuntime
-  -> dispatches bounded task
-  -> watches execution
-  -> collects changed-file/test evidence
-  -> produces architecture diff
-  -> returns PASS / FIX / BLOCK for Controller review
-```
-
-## Phase C — Architecture Diff
-
-Goal: reason about how repository structure changed, not only which lines changed.
-
-Planned evidence:
-
-- dependency graph delta;
-- new/removed module edges;
-- cross-layer import changes;
-- interface changes;
-- new environment/filesystem/network/subprocess side effects;
-- mutable-state ownership changes;
-- file/module complexity delta;
-- new framework coupling;
-- loss of isolated unit-testability;
-- failure-isolation regressions.
-
-The Architecture Diff must separate:
-
-- observed facts;
-- policy violations;
-- advisory warnings;
-- final authority decisions.
-
-## Phase D — Repository Governance
-
-Goal: make Git and PR state first-class governed objects.
-
-Planned capabilities:
-
-- branch/worktree lifecycle;
-- role/runtime-to-workspace binding;
-- commit/push;
-- PR creation/update;
-- CI observation;
-- reviewed-head SHA binding;
-- merge authorization;
-- authorization invalidation when the reviewed head changes;
-- post-merge synchronization.
-
-Mechanical Git actions may be automated. Merge/release authority must remain explicit policy/Controller decisions.
-
-## Phase E — Multi-runtime Expansion
-
-Goal: prove that the governance model is runtime-independent.
-
-Planned adapters:
-
-- Claude Code;
-- Astra;
-- Hermes;
-- future engineering runtimes.
-
-Required design:
-
-```text
-EngineeringRuntime
-  discover()
-  read_context()
-  dispatch(change_contract)
-  observe()
-  interrupt()
-  collect_result()
-  capabilities()
-```
-
-Multi-agent orchestration remains a pluggable execution strategy, not the product definition.
-
-## Phase F — Knowledge & Architecture Memory
-
-Goal: retain engineering knowledge without making human notes the hidden source of truth.
-
-Planned capabilities:
-
-- ADR extraction;
-- Architecture Contract history;
-- architecture-debt ledger;
-- repeated failure-pattern memory;
-- runtime compatibility findings;
-- project/stage/change records;
-- Obsidian-compatible one-way projection.
-
-Any future bidirectional knowledge mode requires explicit provenance and conflict-resolution rules.
-
-## Reference-project hardening
-
-Möbius development should continuously test governance against real project patterns.
-
-### FinTerminal
-
-Target detections:
-
-- adapter -> entrypoint/business-kernel coupling;
-- import-time plugin loading;
-- module-global runtime state;
-- hidden initialization-order requirements;
-- core logic that cannot be isolated from transport/runtime startup.
-
-### FlowTracer
-
-Target preservation rules:
-
-- bootstrap-only application entrypoint;
-- explicit dependency injection;
-- provider abstraction and fake providers;
-- service boundary integrity;
-- early warning for acquisition/intelligence God-service growth.
-
-### Gallop
-
-Target preservation rules:
-
-- deterministic evidence/progression engines;
-- event-journal authority;
-- orchestration service remains orchestration-only;
-- Progressive Mentorship logic stays in dedicated deterministic modules;
-- provider output never directly becomes mastery authority.
-
-## Version sequence
-
-The exact version numbers may change as implementation evidence arrives, but the intended sequence is:
-
-| Version | Primary proof |
-|---|---|
-| **v0.1** | Architecture Contract + repository scanner + baseline Architecture Gate |
-| **v0.2** | Codex governed Change loop |
-| **v0.3** | Architecture Diff + structured findings |
-| **v0.4** | Repository/worktree/PR governance |
-| **v0.5** | CI + exact-SHA review/merge authorization |
-| **v0.6** | Multi-runtime adapter boundary |
-| **v0.7** | Claude Code / Astra / Hermes experiments |
-| **v0.8** | Architecture memory / ADR / debt ledger |
-| **v0.9** | MCP/API control surface for external controllers |
-| **v1.0** | Stable architecture-governed AI engineering control plane |
-
-## Non-goals for early versions
-
-Early versions MUST NOT become:
-
-- a generic autonomous software factory;
-- a benchmark for which model is “smartest”;
-- an unrestricted agent swarm;
-- a replacement for Git, CI, test frameworks, or IDEs;
-- an automatic authority system that silently weakens architecture or security rules;
-- a universal clean-architecture enforcer.
-
-Möbius governs the architecture a project deliberately declares.
-
-## Design rule
-
-> **Govern change, not intelligence. Automate evidence and mechanics. Preserve architecture, judgment, review, and explicit authority.**
+See [Implementation priorities](docs/27-IMPLEMENTATION-PRIORITIES.md), [Product & technical design](docs/30-LIGHTWEIGHT-COLLABORATION-DESIGN.md), and [Master Architecture](docs/20-MOBIUS-MASTER-ARCHITECTURE-v1.md).
