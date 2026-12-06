@@ -69,6 +69,19 @@ Knowledge owns versioned, scoped records with source, author, timestamp, change/
 
 Acceptance: two genuine harness sessions exchange a message and reply, resume correctly after restart, handle duplicate/retry without duplicate internal effects, fail visibly if unsupported, reject cross-project access and unauthorized task execution; demonstrate a human pause. Fakes prove protocol behavior before live adapter claims.
 
+### 4.4 Mention-driven office collaboration
+
+Treat the group chat as a shared human-visible record, not a broadcast inference context. Agents coordinate admitted work like colleagues in an office. Use the existing Runtime and Governance services, not a new control plane or resident manager agent.
+
+- Resolve explicit mentions to stable project-scoped agent IDs. Unmentioned chat is recorded without triggering other agents. Explicit broadcast is passive by default; mass wake requires separate authorized policy. Mentions are structured routing metadata, not arbitrary text in quoted artifacts.
+- On delivery, check membership, session binding, authority, budget and lifecycle. Wake idle recipients only for actionable requests; queue or coalesce messages for busy recipients at supported safe boundaries. Deduplicate, bound exchanges per correlation/change, and prevent recursive wake loops. Unsupported native wake/delivery remains visibly unsupported.
+- Allocate admitted tasks with simple deterministic capability, availability, dependency and budget rules; use stable tie-breaking and explicit ownership to prevent duplicate claims. Agents may propose delegation or request help; the existing Change gate remains authoritative. No claim of global optimality.
+- Inject only the addressed message, necessary context and artifact references. No continuous inference for idle agents, no mandatory LLM routing or summarization. Use existing adaptive effort rules and stop on verified acceptance.
+- Routine exchanges remain inspectable without interrupting the developer. Route authenticated human decision requests for required authority, material risks and unresolved blockers; batch nonurgent requests without suppressing critical alerts. A mention cannot confer permission. Independent authorized tasks may continue while a decision is pending.
+- Keep Rasputin independent: no dependency, capital allocator, extra control plane or mandatory manager model. Preserve the three existing UI surfaces.
+
+Acceptance: demonstrate two native harnesses exchanging targeted messages, an unaddressed third agent receiving no inference dispatch, bounded ping-pong, busy queue handling, unauthorized wake rejection, human escalation and safe stop. Compare matched tasks against manual coordination using verified acceptance, observed provider usage (not assumed quota equivalence), human interventions and review time. Report failures and unknown usage; no savings claims before measurement.
+
 ## 5. Project Progress
 
 The selected project/sprint/release scope is a versioned task/Change graph. Each item has ID, objective, dependencies, positive weight, acceptance criteria, owner, contract version and state. Proposed states: pending, planning, executing, validating, reviewing, accepted, blocked, cancelled. These are UI projections of the governed Change lifecycle, not replacements for it. Define the scope's acceptance point explicitly (e.g. validated review, or merged if delivery requires merge). A PASS gate alone is not acceptance.

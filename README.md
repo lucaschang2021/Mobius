@@ -32,6 +32,14 @@ A lightweight, local-first-by-design collaboration layer for coding harnesses, b
 
 No replacement IDE. No giant project-management dashboard. Keep using the coding tools you already like.
 
+## Work like an office, not a command center
+
+Manage the project. Not the agents.
+
+Agents aim to divide admitted work according to capabilities, availability, dependencies and budget, then coordinate directly through `@mentions`. A mention targets a specific agent's native session and may wake it when authorized; ordinary chat does not wake the entire group. Idle agents do not require continuous inference. Routine coordination stays between agents; consequential decisions, required approvals and unresolved blockers reach the developer.
+
+Use deterministic routing, bounded exchanges and selective context rather than a resident manager model. Stop on verified acceptance. Keep the three visible surfaces unchanged. Rasputin remains independent and is not a runtime dependency. These are design targets, not measured savings or shipped capabilities.
+
 ## Intelligent by default
 
 Möbius aims to adapt reasoning effort automatically at supported turn boundaries. It uses task complexity, risk, validation feedback, budget and runtime capabilities to choose an allowed effort level, escalate when justified and stop when further work is not useful. Manual override and spending limits remain available.
