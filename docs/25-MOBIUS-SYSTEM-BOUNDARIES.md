@@ -13,13 +13,19 @@ Möbius governs software-development change. It is deliberately not the universa
 - engineering evidence collection;
 - repository/worktree/PR governance;
 - coding-runtime adapters;
+- durable project goals, priority revisions, task dependencies and interruption recovery;
+- authorized cloud execution and remote project commands, independent of a user's device;
+- task/context-aware allocation and quota-aware waiting, safe handoff and resumption;
 - architecture-debt and ADR memory;
-- exact-state review and merge authorization workflows.
+- exact-state review and merge authorization workflows;
+- lightweight cross-harness session/message collaboration and shared project context;
+- provider-specific quota observation and evidence-backed project progress projections;
+- bounded development-time adaptive reasoning effort policy.
 
 ## 2. Möbius does not own
 
 - frontier-model intelligence;
-- generic production inference routing;
+- generic production inference routing (development-time effort control within admitted Changes is in scope);
 - organization-wide AI policy outside software development;
 - computational-capital allocation across arbitrary workloads;
 - cross-organization trust/transaction protocols;
@@ -43,7 +49,7 @@ Möbius
   agent engineering workflows / merge authority
 ```
 
-Future integration may allow Möbius to request runtime policy/capabilities from Rasputin, but Möbius must remain independently usable.
+Rasputin remains independent and is not a runtime dependency of Möbius.
 
 ## 4. FlowTracer boundary
 
@@ -80,7 +86,7 @@ They may not implicitly:
 
 Möbius should be described as:
 
-> **Architecture & Development Governance Control Plane for AI Engineering**
+> **The Always-On Project Runtime: persistent, governed cross-harness software engineering.**
 
 not as:
 
@@ -90,4 +96,4 @@ not as:
 - a generic model router;
 - a replacement for Git/CI/IDEs.
 
-Those may be components, integrations, or execution strategies, but they are not the product definition.
+Project continuity is the product definition; multi-agent communication and lightweight management are interaction surfaces. No mandatory hosted service, unlimited inference, provider credential bypass or promise of uninterrupted execution. Orca may be evaluated as an optional execution backend; T3 Code is UX inspiration. Neither is a required dependency or an implemented integration. The three default surfaces and their technical boundaries are defined in [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md).

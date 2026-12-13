@@ -2,7 +2,7 @@
 
 > **Status:** Canonical product architecture
 >
-> Möbius is an **Architecture & Development Governance Control Plane for AI engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
+> Möbius is a **always-on project runtime for governed cross-harness software engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
 
 ## 1. Product thesis
 
@@ -12,7 +12,7 @@ Frontier coding agents can already write software. The emerging systems problem 
 
 Möbius answers that problem.
 
-It is **not primarily a multi-agent orchestrator**. Multi-agent execution is one pluggable execution strategy. The product core is governance over engineering change.
+Project is the durable product subject; Change remains the primary governed engineering object. Cloud-capable project state and authorized execution outlive a user's device and individual agent sessions. Dynamic context-aware allocation, safe interruption recovery and adaptive reasoning are execution policies, not new planes. The lightweight Harness Capsule, Project Progress and Agent Group Chat are command/observation projections. See [31: Always-on Project Runtime](31-ALWAYS-ON-PROJECT-RUNTIME.md) for project continuity and [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for collaboration protocols. These are targets, not shipped capabilities.
 
 ```text
 Agents execute.
@@ -91,7 +91,7 @@ EngineeringRuntime
 └── FutureRuntime
 ```
 
-The runtime plane performs execution; it does not own architecture or merge authority.
+The runtime plane performs execution; it does not own architecture or merge authority. It exposes capability-declared session, message delivery, quota observation and supported reasoning-effort controls. Application services coordinate bounded collaboration across ports. An optional Orca execution backend may be evaluated; native adapters remain independent. Unknown or unsupported capabilities must remain explicit.
 
 ### 3.4 Evidence Plane
 
@@ -126,7 +126,7 @@ Owns Git mechanics and exact repository state:
 
 Retains architecture decisions, engineering lessons, failure patterns, runtime compatibility findings, project history, and human-readable projections such as Obsidian Markdown.
 
-Knowledge is not allowed to override machine-readable project state silently.
+Knowledge is not allowed to override machine-readable project state silently. Scoped, provenance-linked shared project context may be delivered to authorized native sessions without indiscriminately copying conversation history.
 
 ## 4. Architecture Contract
 
@@ -252,9 +252,9 @@ Potential derived artifacts:
 - architecture contract violations;
 - test isolation regressions.
 
-## 7. Multi-agent execution is subordinate to governance
+## 7. Cross-harness collaboration is a first-class experience, subordinate to governance
 
-Möbius can route a change to multiple engineering roles, but orchestration is not the moat.
+Möbius routes admitted work dynamically according to task dependencies, context coupling, capability, quota and availability. A Change can retain a stable owner while execution attempts are reassigned safely. The project does not depend on a fixed agent role, native session or user device.
 
 ```text
                   Möbius Governance
@@ -272,7 +272,7 @@ Möbius can route a change to multiple engineering roles, but orchestration is n
         Codex        Claude Code       Astra
 ```
 
-A single-agent workflow and a multi-agent workflow are governed by the same Change contract.
+A single-agent workflow and a multi-agent workflow are governed by the same Change contract. The group chat is a projection and command surface: messages may propose actions but cannot authorize them. The capsule exposes provider-specific quota observations, never fabricated universal units. Project progress is derived from admitted scope and current acceptance evidence, not chat assertions. Adaptive effort is a bounded runtime policy, never a way to bypass a gate.
 
 ## 8. Controller and automation authority
 
@@ -342,45 +342,7 @@ Protect:
 
 ## 11. Implementation strategy
 
-Möbius remains architecture-first but implementation must proceed narrowly.
-
-### Phase A — Architecture Contract MVP
-
-- repository scanner;
-- contract schema;
-- module map;
-- import/dependency graph;
-- baseline architecture snapshot;
-- initial architecture gate report.
-
-### Phase B — Codex governed execution
-
-- persistent runtime discovery/read/dispatch/status;
-- bounded Change contract;
-- execution evidence;
-- plan gate;
-- post-change architecture diff.
-
-### Phase C — Repository governance
-
-- branch/worktree lifecycle;
-- PR integration;
-- CI evidence;
-- exact-SHA review binding;
-- merge authorization.
-
-### Phase D — Multi-runtime
-
-- Claude Code / Astra / Hermes adapters;
-- capability negotiation;
-- normalized runtime evidence.
-
-### Phase E — Knowledge and organization memory
-
-- ADR extraction;
-- architecture-debt history;
-- project lessons;
-- Obsidian-compatible projection.
+Keep the initial static gate as the foundation. Establish governed Codex execution and persistent evidence, then prove the durable cloud project loop using two cloud-callable harnesses, a mobile command entry point and the Paddock interruption/recovery experiment. Add rule-based adaptive reasoning at supported turn boundaries, and harden repository authority before automated merges. Additional runtimes, optional Orca integration and advanced knowledge projection follow evidence of utility. See [Roadmap](../ROADMAP.md) and [implementation priorities](27-IMPLEMENTATION-PRIORITIES.md) for milestone dependencies and exit criteria.
 
 ## 12. Permanent design rules
 
@@ -396,3 +358,9 @@ Möbius remains architecture-first but implementation must proceed narrowly.
 10. **Architecture contracts are versioned and reviewable.**
 11. **Architecture drift must be observable before it becomes architecture collapse.**
 12. **Möbius must govern its own repository with the same rules it offers to others.**
+
+13. **Lightweight by default.** Preserve native workflows; expose details progressively.
+14. **Honest projections.** Quota, progress and capability uncertainty must remain visible.
+15. **Adaptive execution is bounded.** Effort selection never grants new authority or unlimited spending.
+
+16. **Project continuity.** Persist project state independently of native sessions; continue only eligible authorized work and report explicit waits. No claim of continuous inference without an available executor and budget.

@@ -10,10 +10,10 @@
 |---|---|---|
 | Architecture | Architecture contracts, dependency rules, module ownership, side-effect/state policy, architecture diff semantics | Runtime execution, merge authority |
 | Governance | Stage admission, task admission, exceptions, PASS/FIX/BLOCK, risk acceptance, merge authorization | Provider-specific execution logic |
-| Runtime | Agent discovery, bounded dispatch, status, interruption, result collection | Architecture policy, merge/release authority |
+| Runtime | Agent discovery, bounded dispatch, status, interruption, result collection, capability-declared messaging, quota and effort control | Architecture policy, merge/release authority |
 | Evidence | Mechanical facts and normalized validation records | Final architecture/risk judgment |
 | Repository | Git/worktree/PR/CI mechanics and exact code state | Architecture exceptions, implicit release authority |
-| Knowledge | Durable project memory, ADRs, lessons, human projection | Silent mutation of authoritative machine state |
+| Knowledge | Scoped durable project memory, ADRs, lessons, human projection | Silent mutation of authoritative machine state |
 
 ## 2. Dependency direction
 
@@ -206,3 +206,12 @@ Not allowed:
 Möbius must govern its own development using the same contract model it exposes to other projects.
 
 No internal subsystem is exempt from declared responsibility, dependency direction, side-effect policy, evidence requirements, architecture diff, or explicit exceptions.
+
+## 12. Lightweight collaboration projections (target)
+
+The three default UI surfaces consume read models from the existing planes. Runtime owns provider-specific observations and capabilities; Evidence and Governance own validated acceptance; Knowledge owns scoped shared context. Application services route typed commands and durable messages through ports. Group membership, @mentions, system notices and agent claims never confer Change admission or merge authority. Progress changes only through accepted evidence and versioned scope; quota must carry units, source, freshness and explicit unknown states. Adaptive reasoning may select supported effort at safe turn boundaries only within admitted scope, user budget and policy. Refer to [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for proposed schemas, safety invariants and conformance tests.
+
+
+## 13. Project continuity (target)
+
+Project goal/priority revisions and task state persist outside native sessions. Project commands are authenticated, idempotent and revision-bound; they cannot silently alter admitted scope or authority. Runtime owns bounded attempts, leases, capability checks and waiting/recovery; Repository and Evidence retain authoritative commits and validation facts. A reassignment requires reconciliation of the old attempt, checkpoint/workspace state and permitted scope. Stale attempts cannot accept work or authorize merges. Unknown quota is not unlimited. Cloud execution must enforce project isolation and provider-supported authentication. See [31](31-ALWAYS-ON-PROJECT-RUNTIME.md); existing Change and exact-SHA contracts remain authoritative.
