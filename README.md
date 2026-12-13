@@ -1,12 +1,14 @@
 # Möbius
 
-**Your AI agents work together. You stay in control.**
+**The Always-On Project Runtime.**
 
-A lightweight, local-first-by-design collaboration layer for coding harnesses, backed by architecture and engineering-change governance.
+Your computer sleeps. Your project doesn't have to.
 
-[简体中文](README.zh-CN.md) · [Product & technical design](docs/30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) · [Architecture](docs/20-MOBIUS-MASTER-ARCHITECTURE-v1.md) · [Roadmap](ROADMAP.md) · [MIT](LICENSE)
+Möbius is a cloud-capable collaboration system designed to keep software projects moving across coding harnesses, devices, sessions and quota windows. Direct the project from your phone or computer; authorized cloud executors can continue when your personal computer is off. **The project stays online, not a particular agent or chat window.**
 
-> **Pre-alpha.** The repository currently implements a narrow Python Architecture Gate. The collaboration UI, live quota monitoring, cross-harness messaging, project progress, shared memory and adaptive reasoning described below are planned, not shipped.
+[简体中文](README.zh-CN.md) · [Always-on project runtime](docs/31-ALWAYS-ON-PROJECT-RUNTIME.md) · [Collaboration design](docs/30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) · [Architecture](docs/20-MOBIUS-MASTER-ARCHITECTURE-v1.md) · [Roadmap](ROADMAP.md) · [MIT](LICENSE)
+
+> **Pre-alpha.** The repository currently implements a narrow Python Architecture Gate. Cloud execution, durable project state, mobile commands, multi-harness collaboration, quota-aware recovery and adaptive reasoning are planned, not shipped. Always-on means durable availability and eligible execution, not guaranteed uninterrupted inference.
 
 ## Three things. One small workspace.
 
@@ -21,7 +23,7 @@ A lightweight, local-first-by-design collaboration layer for coding harnesses, b
   Möbius    FIX · architecture check
   You       @Codex Fix it and submit fresh evidence.
   ──────────────────────────────────────────────────────
-  Message your agents…                          @  Send
+  Direct your project…                          @  Send
 ```
 
 *Concept mockup; sample messages, percentages and integrations are illustrative.*
@@ -32,19 +34,20 @@ A lightweight, local-first-by-design collaboration layer for coding harnesses, b
 
 No replacement IDE. No giant project-management dashboard. Keep using the coding tools you already like.
 
-## Work like an office, not a command center
+## How it works
 
-Manage the project. Not the agents.
+1. **Direct the project, not each agent.** Say "verify event cancellation first; pause aesthetics." Update the project's priority revision and affected work at safe boundaries. You set goals, acceptance criteria and consequential approvals; agents choose implementation within admitted scope.
+2. **Allocate by task and context, not job title.** Keep tightly coupled work with one agent. Parallelize independent tasks and use another harness for a bounded handoff or independent verification when beneficial. Select by dependencies, context, capability, availability and budget; do not claim globally optimal allocation.
+3. **Adapt reasoning effort.** Use deterministic checks or low effort for routine work; escalate at a concrete blocker within the task budget. Wait for missing logs instead of guessing with more compute. Map each harness's supported settings separately; otherwise use its native default.
+4. **Preserve progress across interruption.** Persist goals, dependencies, commits, test evidence and blockers outside individual chats. If a harness hits its quota, continue independent eligible work; hand off only when safe, otherwise wait and resume after verified availability. If no executor or budget is available, show the actual waiting reason.
 
-Agents aim to divide admitted work according to capabilities, availability, dependencies and budget, then coordinate directly through `@mentions`. A mention targets a specific agent's native session and may wake it when authorized; ordinary chat does not wake the entire group. Idle agents do not require continuous inference. Routine coordination stays between agents; consequential decisions, required approvals and unresolved blockers reach the developer.
+Targeted `@mentions` remain an optional collaboration mechanism, not a reason to wake every agent. No resident manager model, mandatory Rasputin dependency or extra control plane. The capsule, chat and progress strip are views and intervention surfaces, not the product's core.
 
-Use deterministic routing, bounded exchanges and selective context rather than a resident manager model. Stop on verified acceptance. Keep the three visible surfaces unchanged. Rasputin remains independent and is not a runtime dependency. These are design targets, not measured savings or shipped capabilities.
+## First proof: Paddock
 
-## Intelligent by default
+One real project, two verified cloud-callable harnesses, one mobile command entry point. Have one harness repair Muse event delivery and produce a real event receipt; have the other independently verify the iOS Discover card's event data and official booking status using the same event ID. Simulate executor unavailability, turn off the Windows client, then reprioritize cancellation-sync verification from a phone.
 
-Möbius aims to adapt reasoning effort automatically at supported turn boundaries. It uses task complexity, risk, validation feedback, budget and runtime capabilities to choose an allowed effort level, escalate when justified and stop when further work is not useful. Manual override and spending limits remain available.
-
-Shared project memory gives authorized agents relevant, provenance-linked context without requiring them to copy entire conversations. Native harnesses retain their execution responsibilities.
+Compare against fixed-role allocation using matched tasks and acceptance criteria: correct delivery, duplicated work, human interventions, and observed resource use where available. This is a planned experiment, not a completed result. See the [runtime design and acceptance plan](docs/31-ALWAYS-ON-PROJECT-RUNTIME.md).
 
 ## Simple outside, rigorous inside
 
@@ -98,8 +101,8 @@ python -m pytest
 |---|---|
 | Foundation | Harden Architecture Gate, baseline snapshots and Architecture Diff |
 | Governed execution | Codex-first Change loop, persistent evidence and scoped sessions |
-| Lightweight collaboration | Two-runtime group chat, capsule, accepted progress and shared context |
-| Adaptive reasoning | Capability-aware effort control, budgets, feedback and measured comparisons |
+| Lightweight collaboration | Two cloud-capable runtimes, durable project state, mobile reprioritization, safe resume and thin UI |
+| Adaptive reasoning | Context-aware allocation, capability-aware effort, budgets and Paddock comparison |
 | Repository governance | CI/PR integration, exact-SHA authority, audit and safe expansion |
 
 See the [roadmap](ROADMAP.md) for dependencies and release criteria; the [documentation index](docs/INDEX.md) separates the implemented baseline from target architecture.

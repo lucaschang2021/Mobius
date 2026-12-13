@@ -16,7 +16,8 @@ Read in this order:
 8. [`27-IMPLEMENTATION-PRIORITIES.md`](27-IMPLEMENTATION-PRIORITIES.md) — implementation order after the architecture reset.
 9. [`28-TERMINOLOGY.md`](28-TERMINOLOGY.md) — canonical terms.
 10. [`29-MOBIUS-SELF-GOVERNANCE.md`](29-MOBIUS-SELF-GOVERNANCE.md) — normative engineering rules for this repository.
-11. [`30-LIGHTWEIGHT-COLLABORATION-DESIGN.md`](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) — product experience, capsule, group chat, progress, shared memory and adaptive reasoning target contracts.
+11. [`30-LIGHTWEIGHT-COLLABORATION-DESIGN.md`](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) — lightweight interaction, capsule, group chat, progress, shared context and adaptive reasoning target contracts.
+12. [`31-ALWAYS-ON-PROJECT-RUNTIME.md`](31-ALWAYS-ON-PROJECT-RUNTIME.md) — current product definition, durable project state, cloud execution, dynamic allocation, recovery and Paddock acceptance plan.
 
 The machine-readable repository-level authority is [`../ARCHITECTURE.toml`](../ARCHITECTURE.toml).
 
@@ -46,7 +47,8 @@ Not yet implemented as complete product capabilities:
 - Git/worktree/PR orchestration;
 - exact-SHA merge authorization execution;
 - Codex/Claude Code/Astra/Hermes runtime adapters;
-- persistent Change/event store;
+- persistent Change/event store and durable project runtime;
+- authorized cloud execution, mobile project commands, quota wait/resume and safe cross-harness handoff;
 - knowledge projection;
 - live quota/availability observations and capsule UI;
 - bidirectional cross-harness group chat, shared context and accepted project progress;

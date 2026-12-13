@@ -210,3 +210,8 @@ No internal subsystem is exempt from declared responsibility, dependency directi
 ## 12. Lightweight collaboration projections (target)
 
 The three default UI surfaces consume read models from the existing planes. Runtime owns provider-specific observations and capabilities; Evidence and Governance own validated acceptance; Knowledge owns scoped shared context. Application services route typed commands and durable messages through ports. Group membership, @mentions, system notices and agent claims never confer Change admission or merge authority. Progress changes only through accepted evidence and versioned scope; quota must carry units, source, freshness and explicit unknown states. Adaptive reasoning may select supported effort at safe turn boundaries only within admitted scope, user budget and policy. Refer to [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for proposed schemas, safety invariants and conformance tests.
+
+
+## 13. Project continuity (target)
+
+Project goal/priority revisions and task state persist outside native sessions. Project commands are authenticated, idempotent and revision-bound; they cannot silently alter admitted scope or authority. Runtime owns bounded attempts, leases, capability checks and waiting/recovery; Repository and Evidence retain authoritative commits and validation facts. A reassignment requires reconciliation of the old attempt, checkpoint/workspace state and permitted scope. Stale attempts cannot accept work or authorize merges. Unknown quota is not unlimited. Cloud execution must enforce project isolation and provider-supported authentication. See [31](31-ALWAYS-ON-PROJECT-RUNTIME.md); existing Change and exact-SHA contracts remain authoritative.

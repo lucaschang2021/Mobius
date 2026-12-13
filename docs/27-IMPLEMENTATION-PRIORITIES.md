@@ -1,8 +1,8 @@
 # Möbius Implementation Priorities
 
-> Status: **Execution priorities for lightweight collaboration**
+> Status: **Execution priorities for the always-on project runtime**
 
-Preserve the deterministic governance foundation while prioritizing a small usable collaboration experience. Read-only UI and fake adapter prototyping may overlap the foundation; do not claim live capability until proven. The [Roadmap](../ROADMAP.md) defines milestone exit evidence.
+Preserve the deterministic governance foundation while prioritizing a durable project loop with a small command and observation surface. Read-only UI and fake adapter prototyping may overlap the foundation; do not claim live capability until proven. The [Roadmap](../ROADMAP.md) defines milestone exit evidence.
 
 ## P0 — Architecture Contract MVP
 
@@ -67,13 +67,13 @@ Change Contract
 
 The previous persistent-thread work remains useful here.
 
-## P3 — Lightweight collaboration
+## P3 — Always-on project runtime
 
-Persist scoped sessions/messages and Change events; prove two native harnesses with bounded bidirectional communication and visible delivery failure. Add the three compact UI components, honest quota observations, accepted progress projection and minimal scoped shared context. Codex first; choose the second harness by verified capability. Use fake ports before live integration.
+Persist project goals/priority revisions, task dependencies, Change events, evidence references, execution leases and blockers independently of native sessions. Prove two authorized cloud-callable harnesses and authenticated mobile commands. Verify provider terms and session semantics before live integration. Demonstrate Windows-off execution, safe handoff or explicit waiting, quota recovery and revision-aware reprioritization with Paddock. Use fake ports before live integration; add the thin capsule, chat and progress views without a large dashboard. See [31](31-ALWAYS-ON-PROJECT-RUNTIME.md).
 
 ## P4 — Adaptive reasoning
 
-Implement deterministic effort policy, capability negotiation, user override, budgets and safe turn-boundary adjustments. Run matched fixed/adaptive comparisons. Do not claim savings or cross-provider compute equivalence in advance.
+Implement context-aware task allocation, deterministic effort policy, capability negotiation, user override, budgets and safe turn-boundary adjustments. Run matched fixed-role/dynamic and fixed-effort/adaptive comparisons. Do not claim savings or cross-provider compute equivalence in advance.
 
 ## P5 — Repository governance
 
@@ -95,4 +95,4 @@ Do not prioritize early:
 
 The first product proof is simple:
 
-> Möbius can make heterogeneous native agents collaborate in one small workspace, expose trustworthy resource/progress state, and detect architectural regressions without sacrificing explicit authority.
+> Möbius can keep an admitted project progressing across device shutdown, executor loss and quota recovery, accept mobile reprioritization, and deliver verified engineering evidence without sacrificing explicit authority.

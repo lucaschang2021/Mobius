@@ -1,15 +1,15 @@
 # Möbius Roadmap
 
-> Pre-alpha. The narrow Python Architecture Gate exists; the lightweight collaboration product and integrations are planned. Milestones are evidence-gated, not promised release dates.
+> Pre-alpha. The narrow Python Architecture Gate exists; the always-on project runtime, cloud execution and integrations are planned. Milestones are evidence-gated, not promised release dates.
 
-**Product goal:** a small companion workspace with a Harness Capsule, evidence-backed Project Progress and cross-harness Agent Group Chat. Behind it: shared context, adaptive reasoning and rigorous engineering-change governance.
+**Product goal:** keep an admitted software project progressing across devices, harnesses, interruptions and quota windows. A small command/observation surface exposes the durable project state. See [Always-on project runtime](docs/31-ALWAYS-ON-PROJECT-RUNTIME.md).
 
 | Milestone | Deliverables | Exit evidence |
 |---|---|---|
 | A — Contract foundation | Harden contract validation, resolve relative imports, module graph, baseline snapshots, stable findings, architecture diff, baseline-no-regression | Reproduce reference project findings and preservation rules without executing target code |
 | B — Governed execution | Persistent Change/event store, Codex native session adapter, Plan Gate, scope/permissions, validation manifests, progress projection | One end-to-end bounded Change; deterministic event replay and evidence-backed acceptance; no implicit merge |
-| C — Lightweight collaboration | Capability registry, durable message routing, second verified harness, scoped context, quota observations, three-component companion UI | Real cross-harness message/reply, restart/retry, user pause, unknown/stale quota, evidence progress; project isolation |
-| D — Adaptive reasoning | Rule-based effort policy, capability mapping, safe turn boundaries, budgets, audit, manual override | Supported effort change confirmed in runtime; fixed-vs-adaptive matched evaluation, quality/cost/latency report |
+| C — Always-on project runtime | Durable project goal/priority revisions, task dependencies, leases/checkpoints, two verified cloud-callable harnesses, authenticated mobile command, quota wait/resume, thin UI | Paddock end-to-end proof: Windows off, executor unavailable, mobile reprioritization, safe handoff or wait, verified resume, real evidence and project isolation |
+| D — Context-aware allocation & effort | Task/context-based allocation, rule-based effort policy, capability mapping, safe turn boundaries, budgets, audit, manual override | Supported effort change confirmed in runtime; Paddock fixed-role vs dynamic allocation comparison; report correctness, duplicate work, human intervention, observed usage and latency |
 | E — Repository authority | Worktree/PR/CI mechanics, exact reviewed-head authorization, invalidation, controlled merge, hardening | New SHA invalidates previous approval; unauthorized merge denied in controlled paths; CI failure handled |
 | F — Ecosystem & knowledge | Additional runtime adapters, optional Orca evaluation, ADR/debt history, Obsidian projection, API/MCP | Adapter conformance, scoped retrieval, real reference users and independent integrations |
 
@@ -28,7 +28,7 @@ Full architecture diff, graph resolution, live adapters, messaging, progress, UI
 FinTerminal: adapter/entrypoint coupling, plugin side effects, hidden global state and initialization coupling.
 FlowTracer: bootstrap, provider/fake boundaries, acquisition/intelligence growth.
 Gallop: deterministic domain engines, event-journal authority, orchestration boundaries.
-Paddock is a candidate real collaboration workflow, subject to user-approved scope, not a completed experiment.
+Paddock is the first planned real collaboration proof, not a completed experiment. One executor repairs Muse delivery and produces an event receipt; the other independently verifies the same event ID in iOS Discover and official booking status. Simulate unavailability, turn off Windows and reprioritize cancellation-sync verification from a phone. See the [acceptance plan](docs/31-ALWAYS-ON-PROJECT-RUNTIME.md).
 
 ## Non-goals
 

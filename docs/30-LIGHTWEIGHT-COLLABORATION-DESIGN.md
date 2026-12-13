@@ -1,20 +1,20 @@
 # Möbius Lightweight Collaboration — Product & Technical Design
 
-> Status: target design, not an implementation claim. Extends the six-plane architecture in [20](20-MOBIUS-MASTER-ARCHITECTURE-v1.md); [21](21-MOBIUS-ARCHITECTURE-CONTRACT.md), [22](22-MOBIUS-CROSS-PLANE-CONTRACT.md), [26](26-MOBIUS-GOVERNED-CHANGE-MODEL.md) and the repository contract remain authoritative for governance. Design revision: lightweight collaboration.
+> Status: target design, not an implementation claim. Extends the six-plane architecture in [20](20-MOBIUS-MASTER-ARCHITECTURE-v1.md); [21](21-MOBIUS-ARCHITECTURE-CONTRACT.md), [22](22-MOBIUS-CROSS-PLANE-CONTRACT.md), [26](26-MOBIUS-GOVERNED-CHANGE-MODEL.md) and the repository contract remain authoritative for governance. Design revision: lightweight interaction for the [always-on project runtime](31-ALWAYS-ON-PROJECT-RUNTIME.md).
 
 ## 1. Product intent
 
-Users want to know what resources remain, what progress is verified and what agents are discussing. Optimize the actual experience, not the visible depth of the system. Retain native harness workflows and a small companion interface rather than a replacement IDE, autonomous software factory or heavyweight project-management suite.
+The project is the durable product subject. Users direct goals and priorities rather than individual agents; collaboration surfaces expose verified progress, resource state and relevant exchanges. Optimize the actual experience, not the visible depth of the system. Retain native harness workflows and a small companion interface rather than a replacement IDE, autonomous software factory or heavyweight project-management suite.
 
-Default surface: a compact Harness Capsule, a single Project Progress strip and a familiar Agent Group Chat. Everything else is progressive disclosure. Adaptive Reasoning, scoped memory, repository mechanics and architecture governance run behind the surface; surface consequential failures, uncertainty, approvals and budget limits. Prefer local-first operation; remote execution/sync and specific UI frameworks are not decided.
+Default surface: a compact Harness Capsule, a single Project Progress strip and a familiar Agent Group Chat. Everything else is progressive disclosure. Adaptive Reasoning, scoped memory, repository mechanics and architecture governance run behind the surface; surface consequential failures, uncertainty, approvals and budget limits. Cloud-capable state and authorized execution independent of the user's computer are required for the first proof. Local executors may remain optional; a local-only executor cannot continue while its host is off. Hosting topology and UI frameworks remain undecided.
 
 ## 2. Logical structure (not new core planes)
 
 ```text
 Interaction projection: Capsule | Progress | Group Chat
                  ↕ commands / read models
-Application collaboration services: session routing / message delivery /
-  quota observation / progress projection / reasoning policy
+Application collaboration services: durable project commands / task allocation /
+  session routing / message delivery / quota wait-resume / progress / effort
                  ↕ typed ports and events
 Existing six planes:
   Governance | Architecture | Runtime | Evidence | Repository | Knowledge
@@ -71,11 +71,11 @@ Acceptance: two genuine harness sessions exchange a message and reply, resume co
 
 ### 4.4 Mention-driven office collaboration
 
-Treat the group chat as a shared human-visible record, not a broadcast inference context. Agents coordinate admitted work like colleagues in an office. Use the existing Runtime and Governance services, not a new control plane or resident manager agent.
+Treat the group chat as a shared human-visible record, not a broadcast inference context. Agents coordinate admitted work dynamically by task and context, not permanent office roles. Use the existing Runtime and Governance services, not a new control plane or resident manager agent.
 
 - Resolve explicit mentions to stable project-scoped agent IDs. Unmentioned chat is recorded without triggering other agents. Explicit broadcast is passive by default; mass wake requires separate authorized policy. Mentions are structured routing metadata, not arbitrary text in quoted artifacts.
 - On delivery, check membership, session binding, authority, budget and lifecycle. Wake idle recipients only for actionable requests; queue or coalesce messages for busy recipients at supported safe boundaries. Deduplicate, bound exchanges per correlation/change, and prevent recursive wake loops. Unsupported native wake/delivery remains visibly unsupported.
-- Allocate admitted tasks with simple deterministic capability, availability, dependency and budget rules; use stable tie-breaking and explicit ownership to prevent duplicate claims. Agents may propose delegation or request help; the existing Change gate remains authoritative. No claim of global optimality.
+- Allocate admitted tasks with simple capability, availability, dependency, context-coupling and budget rules; keep coupled work together and parallelize independent tasks only when beneficial; use stable tie-breaking and explicit ownership to prevent duplicate claims. Agents may propose delegation or request help; the existing Change gate remains authoritative. No claim of global optimality.
 - Inject only the addressed message, necessary context and artifact references. No continuous inference for idle agents, no mandatory LLM routing or summarization. Use existing adaptive effort rules and stop on verified acceptance.
 - Routine exchanges remain inspectable without interrupting the developer. Route authenticated human decision requests for required authority, material risks and unresolved blockers; batch nonurgent requests without suppressing critical alerts. A mention cannot confer permission. Independent authorized tasks may continue while a decision is pending.
 - Keep Rasputin independent: no dependency, capital allocator, extra control plane or mandatory manager model. Preserve the three existing UI surfaces.
@@ -96,7 +96,7 @@ Acceptance: deterministic replay; no progress from agent claims; stale SHA inval
 
 ### 6.1 Scope and action
 
-Development-time reasoning resource policy only; not model training or generic production inference routing (Rasputin boundary). Inputs: admitted task type/complexity, risk, current phase, validation/failure signals, latency, observed budget and freshness, user settings, runtime capability. Actions: supported effort for next turn, continue/stop, deterministic repair, request review or escalate to human. Later optional authorized runtime/model routing is separate; preserve workspace and permission boundaries.
+Development-time reasoning resource policy only; not model training or generic production inference routing (Rasputin boundary). Inputs: admitted task type/complexity, risk, current phase, validation/failure signals, latency, observed budget and freshness, user settings, runtime capability. Actions: supported effort for next turn, continue/stop, deterministic repair, request review or escalate to human. Task reassignment and quota recovery follow the durable project runtime contract; preserve workspace and permission boundaries. Missing evidence is a waiting condition, not an automatic effort escalation.
 
 Each adapter declares supported effort options, whether it can change them per turn/session/launch, supported model IDs, budget observability, interrupt and resume semantics. Normalize *intent* (economy/balanced/deep) to supported provider options; these labels are not equivalent compute units. Unsupported effort control remains native/default or manual, with honest UI. Never silently switch model/provider or start a new paid session without user policy authorization. Do not attempt to modify hidden reasoning or interrupt an in-flight generation solely to change effort. Apply changes at documented safe boundaries.
 
@@ -120,7 +120,7 @@ Orca: evaluate as an optional adapter for orchestration/session/worktree capabil
 
 1. Harden existing Architecture Gate and baseline/diff evidence.
 2. Establish a persistent Change/event store, bounded Codex adapter, acceptance projection and fake runtime for deterministic tests.
-3. Add a thin companion UI with three surfaces and two verified native harnesses; test live message/reply, unknown quota, evidence progress, pause/resume and restart. No complex dashboard.
+3. Prove the durable cloud project loop with two verified cloud-callable harnesses, mobile commands, safe handoff/wait/resume and Paddock evidence. Add thin observation surfaces and test targeted delivery, unknown quota, pause and restart. No complex dashboard.
 4. Add AUTO effort at supported turn boundaries for at least one verified runtime; record policy, budgets and comparison experiment before claiming efficiency.
 5. Harden Git/PR/CI exact-SHA authority before automated merges. Expand runtimes, memory and optional Orca backend only after conformance and useful evidence.
 

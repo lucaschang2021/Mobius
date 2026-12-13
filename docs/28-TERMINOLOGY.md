@@ -23,4 +23,9 @@ Use these terms consistently across future documentation and implementation.
 - **Shared Memory** — scoped, provenance-linked shared project context owned by Knowledge.
 - **Capability Declaration** — supported runtime actions, semantics and limitations, not inferred equivalence.
 
-Use lightweight cross-harness collaboration as the user-facing product description and engineering-change governance as its core. Avoid **multi-agent orchestrator**, **Codex thread manager**, or **autonomous software factory** as the sole product definition.
+Use always-on project runtime as the user-facing product description and engineering-change governance as its authority foundation. Project is the durable product subject; Change remains the governed engineering object. Avoid **multi-agent orchestrator**, **Codex thread manager**, or **autonomous software factory** as the sole product definition.
+
+- **Project** — durable goals, priority/scope revisions, dependencies, evidence and blockers independent of a specific agent or device.
+- **Execution Attempt** — a bounded, leased dispatch of an admitted task to a verified runtime, with revision and evidence binding.
+- **Waiting** — explicit non-executing state with a blocker and recovery condition, not failed or falsely running.
+- **Context-aware allocation** — task-driven selection that accounts for context coupling, dependencies, capability, availability and budget rather than fixed roles.

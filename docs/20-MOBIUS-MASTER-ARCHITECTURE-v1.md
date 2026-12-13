@@ -2,7 +2,7 @@
 
 > **Status:** Canonical product architecture
 >
-> Möbius is a **lightweight cross-harness collaboration layer backed by an Architecture & Development Governance Control Plane for AI engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
+> Möbius is a **always-on project runtime for governed cross-harness software engineering**. It governs how heterogeneous coding agents plan, modify, validate, review, and evolve software systems without allowing implementation speed to silently destroy architecture, test contracts, or authority boundaries.
 
 ## 1. Product thesis
 
@@ -12,7 +12,7 @@ Frontier coding agents can already write software. The emerging systems problem 
 
 Möbius answers that problem.
 
-The user-facing product is a lightweight companion: Harness Capsule, Project Progress and Agent Group Chat. Cross-harness collaboration is a first-class experience; multi-agent orchestration is a pluggable execution strategy, not a replacement for the governance core. The primary governed object remains Change. Adaptive reasoning and scoped shared context are background services. See the [lightweight collaboration design](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for proposed protocols and acceptance criteria. All new collaboration capabilities are targets, not shipped features.
+Project is the durable product subject; Change remains the primary governed engineering object. Cloud-capable project state and authorized execution outlive a user's device and individual agent sessions. Dynamic context-aware allocation, safe interruption recovery and adaptive reasoning are execution policies, not new planes. The lightweight Harness Capsule, Project Progress and Agent Group Chat are command/observation projections. See [31: Always-on Project Runtime](31-ALWAYS-ON-PROJECT-RUNTIME.md) for project continuity and [30](30-LIGHTWEIGHT-COLLABORATION-DESIGN.md) for collaboration protocols. These are targets, not shipped capabilities.
 
 ```text
 Agents execute.
@@ -254,7 +254,7 @@ Potential derived artifacts:
 
 ## 7. Cross-harness collaboration is a first-class experience, subordinate to governance
 
-Möbius can route a change to multiple engineering roles, but orchestration is not the moat.
+Möbius routes admitted work dynamically according to task dependencies, context coupling, capability, quota and availability. A Change can retain a stable owner while execution attempts are reassigned safely. The project does not depend on a fixed agent role, native session or user device.
 
 ```text
                   Möbius Governance
@@ -342,7 +342,7 @@ Protect:
 
 ## 11. Implementation strategy
 
-Keep the initial static gate as the foundation. Establish governed Codex execution and persistent evidence, then prove the small three-surface product with two native harnesses. Add rule-based adaptive reasoning at supported turn boundaries, and harden repository authority before automated merges. Additional runtimes, optional Orca integration and advanced knowledge projection follow evidence of utility. See [Roadmap](../ROADMAP.md) and [implementation priorities](27-IMPLEMENTATION-PRIORITIES.md) for milestone dependencies and exit criteria.
+Keep the initial static gate as the foundation. Establish governed Codex execution and persistent evidence, then prove the durable cloud project loop using two cloud-callable harnesses, a mobile command entry point and the Paddock interruption/recovery experiment. Add rule-based adaptive reasoning at supported turn boundaries, and harden repository authority before automated merges. Additional runtimes, optional Orca integration and advanced knowledge projection follow evidence of utility. See [Roadmap](../ROADMAP.md) and [implementation priorities](27-IMPLEMENTATION-PRIORITIES.md) for milestone dependencies and exit criteria.
 
 ## 12. Permanent design rules
 
@@ -362,3 +362,5 @@ Keep the initial static gate as the foundation. Establish governed Codex executi
 13. **Lightweight by default.** Preserve native workflows; expose details progressively.
 14. **Honest projections.** Quota, progress and capability uncertainty must remain visible.
 15. **Adaptive execution is bounded.** Effort selection never grants new authority or unlimited spending.
+
+16. **Project continuity.** Persist project state independently of native sessions; continue only eligible authorized work and report explicit waits. No claim of continuous inference without an available executor and budget.
